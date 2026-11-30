@@ -1,7 +1,7 @@
 // Only the files shipped with Kanalen belong in the offline cache.
 const scope = self.registration.scope;
 const prefix = 'kanalen-shell:' + new URL(scope).pathname + ':';
-const cacheName = prefix + '1.5.6';
+const cacheName = prefix + '1.5.7';
 const indexUrl = new URL('index.html', scope).href;
 const shellFiles = [
   'index.html',
